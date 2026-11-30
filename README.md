@@ -333,6 +333,7 @@ across software engineering domains.
 | 322 | 2026-11-27 | Maintained consistency in the daily development log and tracked ongoing learning progress |
 | 323 | 2026-11-28 | Maintained consistency in the daily development log and tracked ongoing learning progress |
 | 324 | 2026-11-29 | Maintained consistency in the daily development log and tracked progress toward ongoing learning goals |
+| 325 | 2026-11-30 | Prepared for the Natural Language Processing (NLP) external practical examination by revising key concepts and practical topics |
 ---
 
 ## Rules
