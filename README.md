@@ -334,6 +334,7 @@ across software engineering domains.
 | 323 | 2026-11-28 | Maintained consistency in the daily development log and tracked ongoing learning progress |
 | 324 | 2026-11-29 | Maintained consistency in the daily development log and tracked progress toward ongoing learning goals |
 | 325 | 2026-11-30 | Prepared for the Natural Language Processing (NLP) external practical examination by revising key concepts and practical topics |
+| 326 | 2026-12-01 | Prepared for Computer Networks exams by studying Network Layer devices, internetworking, IPv4 and IPv6 addressing, subnetting, RIP, OSPF, BGP, static and dynamic routing, routing commands, distance vector, and link state protocols |
 ---
 
 ## Rules
