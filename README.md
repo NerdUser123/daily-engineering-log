@@ -338,6 +338,7 @@ across software engineering domains.
 | 327 | 2026-12-02 | Maintained consistency in the daily development log and tracked ongoing learning progress |
 | 328 | 2026-12-03 | Prepared for the Summer Internship external practical examination by revising internship-related concepts and practical topics |
 | 329 | 2026-12-04 | Prepared for Artificial Intelligence (AI) and Computer Networks (CN) external final examinations by revising key concepts, important topics, and exam-oriented questions |
+| 330 | 2026-12-05 | Prepared for Artificial Intelligence (AI) and Natural Language Processing (NLP) external final examinations by revising core concepts, important topics, and exam-oriented questions |
 ---
 
 ## Rules
