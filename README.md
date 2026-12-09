@@ -341,6 +341,7 @@ across software engineering domains.
 | 330 | 2026-12-05 | Prepared for Artificial Intelligence (AI) and Natural Language Processing (NLP) external final examinations by revising core concepts, important topics, and exam-oriented questions |
 | 331 | 2026-12-07 | Prepared for Natural Language Processing (NLP) and Computer Networks (CN) examinations by revising important concepts, core topics, and exam-oriented questions |
 | 332 | 2026-12-08 | Prepared for Artificial Intelligence (AI) and Computer Networks (CN) examinations by revising important concepts, core topics, and exam-oriented questions |
+| 333 | 2026-12-09 | Studied Unit all 4 of Computer Networks, covering entire syllabus for the final end sem theory exam of CN |
 ---
 
 ## Rules
